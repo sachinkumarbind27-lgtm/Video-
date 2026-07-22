@@ -1,0 +1,6 @@
+{
+  "name": "MediaHub Pro",
+  "description": "Premium All-in-One Media Manager, Music & Video Player, Cleaner and Private Vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
